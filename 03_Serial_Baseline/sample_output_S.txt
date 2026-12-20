@@ -1,0 +1,26 @@
+SmogCast serial baseline
+  tier S  dx = 1000 m  grid 120 x 120  members 16
+  dt = 144.0000 s  steps/hour = 25  total steps = 1200
+  cell updates per member = 1.728e+07
+  input mode: builtin
+  member  0 done: final min 34.076  mean 86.692  max 160.904  checksum 68ad07d8901d229a
+  member  1 done: final min 30.344  mean 83.916  max 164.580  checksum cfe97103565fced5
+  member  2 done: final min 20.881  mean 70.777  max 159.605  checksum eb9ff0d92e74b91a
+  member  3 done: final min 21.263  mean 74.114  max 190.980  checksum ad009a1d1902d2f0
+  member  4 done: final min 14.517  mean 66.197  max 160.305  checksum acd78686141148c1
+  member  5 done: final min 32.311  mean 78.130  max 161.084  checksum 6bf3eb9ae83108c9
+  member  6 done: final min 18.787  mean 78.405  max 160.881  checksum aa38a0825921f686
+  member  7 done: final min 21.069  mean 75.120  max 160.754  checksum 8e226c7398c1f4d4
+  member  8 done: final min 24.050  mean 82.618  max 162.249  checksum b6883b4d93f5ddbe
+  member  9 done: final min 33.180  mean 81.314  max 161.139  checksum bfeb6c1be23f3ac1
+  member 10 done: final min 20.935  mean 75.378  max 160.658  checksum 8e0d751de7ad4e39
+  member 11 done: final min 32.661  mean 84.363  max 161.012  checksum d054674f808024d8
+  member 12 done: final min 14.621  mean 56.457  max 158.907  checksum 2125019152829ff4
+  member 13 done: final min 33.051  mean 82.099  max 161.011  checksum 9ef2ef0094e77729
+  member 14 done: final min 34.121  mean 86.630  max 161.154  checksum 0c499190355be6f1
+  member 15 done: final min 33.912  mean 84.795  max 161.293  checksum c934e6456ede0ec2
+
+Timing (seconds, wall-clock, std::chrono::steady_clock)
+  setup/input 0.0072 | emission 0.0105 | boundary 0.0067 | stencil 0.7820 | reductions 0.1071 | output 0.0286
+  TOTAL 0.9524 s   stencil share 82.1%   ns per cell update 2.828
+  member-0 checksum 68ad07d8901d229a

@@ -1,0 +1,11 @@
+SmogCast serial baseline
+  tier M  dx = 250 m  grid 480 x 480  members 1
+  dt = 33.0275 s  steps/hour = 109  total steps = 5232
+  cell updates per member = 1.205e+09
+  input mode: builtin
+  member  0 done: final min 32.034  mean 87.218  max 168.092  checksum 2e78eeb3335e9781
+
+Timing (seconds, wall-clock, std::chrono::steady_clock)
+  setup/input 0.0817 | emission 0.0286 | boundary 0.0159 | stencil 4.2980 | reductions 0.0861 | output 0.0102
+  TOTAL 4.5283 s   stencil share 94.9%   ns per cell update 3.565
+  member-0 checksum 2e78eeb3335e9781

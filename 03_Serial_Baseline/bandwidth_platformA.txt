@@ -1,0 +1,2 @@
+best time 0.0801 s   bandwidth 11.98 GB/s (24 B/elem)   15.97 GB/s (32 B/elem incl. write-allocate)
+checksum 14.0

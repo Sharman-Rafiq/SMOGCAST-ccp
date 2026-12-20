@@ -1,0 +1,12 @@
+SmogCast serial baseline - verification tests
+  [PASS] T1 steps for 48 h match CCP table                    S=1200 M=5232 L=15360 XL=38400 
+  [PASS] T2 uniform field is a fixed point                    max |C-100| = 0.00e+00
+  [PASS] T3 decay-only vs exact solution                      C=17.741825 discrete=17.741825 analytic=17.763933
+  [PASS] T4 diffusion conserves mass                          relative mass change = 5.36e-15
+  [PASS] T5 reflection symmetry preserved                     max asymmetry = 1.42e-14
+  [PASS] T6 stable & non-negative at |u|=|v|=3 m/s            min = 0.000e+00  max = 1.156e+01 (start 1e4)
+  [PASS] T7 advection speed and direction                     centre moved 57.60 km, expected 57.60 km
+  [PASS] T8 in-place update differs from double-buffered      max difference after ONE step = 7.302e+00
+  [PASS] T9 bit-for-bit reproducible                          checksums 2e8fcf1ca56fab79 / 2e8fcf1ca56fab79
+
+ALL TESTS PASSED: 0 test(s) failed
