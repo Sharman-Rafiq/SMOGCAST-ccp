@@ -1,7 +1,5 @@
 # SmogCast — Phase 1 (Analyze and Baseline)
 
-CC425 Parallel & Distributed Computing · Complex Computing Problem CCP-1 · Fall 2026
-Group: **[Group name]** — Moeez Shah, [Member 2], [Member 3], [Member 4]
 
 ## Contents
 
